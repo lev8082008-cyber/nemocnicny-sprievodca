@@ -101,7 +101,7 @@ Podľa pravidiel predmetu (https://kurzy.kpi.fei.tuke.sk/ux/ai.html):
 - **Nástroj:** Claude (Anthropic).
 - **Na čo bol použitý:** návrh a generovanie zdrojového kódu React prototypu (komponenty, stav aplikácie, štýly, testy) podľa zadania a FigJam prototypu, a návrh textu tohto README.
 - **Vlastná práca autora:** FigJam prototyp a scenáre (vstup pre implementáciu), zadanie požiadaviek, spustenie a overenie prototypu, úprava dát a textov, videoprezentácia a finálna kontrola reflexie.
-- Figma Make: <DOPLNIŤ: použité / nepoužité>
+- Figma Make: <nepoužité>
 
 ## Nepovinné podklady
 

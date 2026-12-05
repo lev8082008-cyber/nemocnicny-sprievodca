@@ -10,7 +10,7 @@ Technológie: React 18, Vite, HTML, CSS. Bez backendu, s simulovanými lokálnym
 Požiadavky: Node.js 20 alebo novší a npm.
 
 ```bash
-git clone <URL repozitára>
+git clone <https://github.com/lev8082008-cyber/nemocnicny-sprievodca.git>
 cd nemocnicny-sprievodca
 npm install
 npm run dev
@@ -28,7 +28,6 @@ npm test          # testy logiky trasy a oboch scenárov
 
 ## Videoprezentácia
 
-<DOPLNIŤ: verejný (Unlisted) odkaz na YouTube, max. 3 minúty>
 
 Video ukazuje hlavný scenár, problémový scenár a responzivitu.
 

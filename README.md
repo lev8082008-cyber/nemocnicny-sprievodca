@@ -27,9 +27,7 @@ npm test          # testy logiky trasy a oboch scenárov
 ```
 
 ## Videoprezentácia
-
-
-Video ukazuje hlavný scenár, problémový scenár a responzivitu.
+https://youtu.be/Z5O4WH0Vgo0
 
 ## Implementované scenáre
 
